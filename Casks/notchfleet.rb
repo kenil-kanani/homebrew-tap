@@ -1,6 +1,6 @@
 cask "notchfleet" do
-  version "0.2.1"
-  sha256 "a1575b002550fe75242d4cdfc788a1d2caad60903cf0174251578ad917742f19"
+  version "0.2.2"
+  sha256 "9b46484db29ac6c3eccfab25b3887592bcf43e47b40387d7e0d53857153be5a7"
 
   url "https://github.com/kenil-kanani/notchfleet/releases/download/v#{version}/NotchFleet.dmg"
   name "NotchFleet"
